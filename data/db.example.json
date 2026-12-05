@@ -1,0 +1,46 @@
+{
+  "nextOrderId": 1001,
+  "nextSettlementId": 501,
+  "products": [
+    {
+      "id": 1,
+      "sku": "SAMPLE-RICE-1KG",
+      "name": "Sample Rice 1kg",
+      "category": "Staples",
+      "unit": "bag",
+      "hsn": "1006",
+      "price": 100,
+      "stock": 25,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 2,
+      "sku": "SAMPLE-GHEE-500G",
+      "name": "Sample Ghee 500g",
+      "category": "Dairy",
+      "unit": "jar",
+      "hsn": "0405",
+      "price": 200,
+      "stock": 12,
+      "reserved": 0,
+      "reorderLevel": 4
+    }
+  ],
+  "orders": [],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Sample Customer",
+      "phone": "",
+      "type": "Retail",
+      "gstin": "",
+      "creditLimit": 5000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0
+    }
+  ],
+  "settlements": [],
+  "auditLog": []
+}
